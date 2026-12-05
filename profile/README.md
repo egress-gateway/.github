@@ -24,7 +24,16 @@ Scripts, dependencies, and tools can all initiate network requests. We are build
 
 Placing real API keys inside a container lets code running there copy or leak them. Workloads instead use placeholder credentials. After verifying the workload's identity, destination, and permissions, the gateway replaces those placeholders with the appropriate service credentials before forwarding the request. Real credentials stay in trusted infrastructure.
 
+## Repositories
+
+- [egress-gateway](https://github.com/egress-gateway/egress-gateway) — data plane runtime: Envoy, the Istio agent, and an extensible OPA in one image, as a Workload Proxy or an Egress Gateway
+- [egress-gateway-policy](https://github.com/egress-gateway/egress-gateway-policy) — shared OPA policy layer for workload rules, request inspection, and bundle construction
+- [egress-gateway-networking](https://github.com/egress-gateway/egress-gateway-networking) — restricted Kubernetes/Calico network binding and independent acceptance suite
+- [egress-gateway-controller](https://github.com/egress-gateway/egress-gateway-controller) — controller design for GatewayProfile CRDs, ServiceAccount binding, and Pod admission; implementation is pending, see the [wiki](https://github.com/egress-gateway/egress-gateway-controller/wiki)
+
 ## Follow along
+
+Created and maintained by [Nicholas](https://github.com/nicholas-1vbw) · [X](https://x.com/nicholas1vbw).
 
 We're in early development. Use cases, design feedback, and contributions are welcome.
 
